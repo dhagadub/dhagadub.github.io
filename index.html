@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MACLUUMAAD</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    background: #1e293b;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #0f172a, #334155);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+/* MAIN SECTIONS */
+section {
+    padding: 60px 10%;
+}
+
+.section-title {
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* CATEGORY CARDS */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ARTICLES */
+.article {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2563eb;
+}
+
+/* FOOTER */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>MACLUUMAAD.COM</h2>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#topics">MAWDUUCYADA</a></li>
+            <li><a href="#articles">MAQAALLADA</a></li>
+            <li><a href="#resources">KAABAYAASHA</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>AQOON KOBOC WAA GARAAD KOBOC</h1>
+    <p>HOYGA AQOONTA.</p>
+</section>
+
+<section id="topics">
+    <h2 class="section-title">MAWDUUCYO MUHIIM AH</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>TEKNOOLOJI</h3>
+            <p>Wax ka ogow IT, cybersecurity, iyo computer ka.</p>
+        </div>
+        <div class="card">
+            <h3>TAARIIKH</h3>
+            <p>ka bogo taariikhda dunida, tan muslim ka iyo tan dalkeenna hooyo.</p>
+        </div>
+        <div class="card">
+            <h3>SAYNIS</h3>
+            <p>fahan fog u yeelo physics, biology, iyo scientific discoveries.</p>
+        </div>
+    </div>
+</section>
+
+<section id="articles">
+    <h2 class="section-title">MAQAALLO XUL AH</h2>
+    
+    <div class="article">
+        <h3>What is Cybersecurity?</h3>
+        <p>Cybersecurity refers to the practice of protecting systems, networks, and data from digital attacks...</p>
+    </div>
+
+    <div class="article">
+        <h3>The Industrial Revolution Explained</h3>
+        <p>The Industrial Revolution was a period of major industrialization that transformed economies...</p>
+    </div>
+
+    <div class="article">
+        <h3>How the Internet Works</h3>
+        <p>The Internet is a global network of connected computers that communicate using standardized protocols...</p>
+    </div>
+</section>
+
+<section id="resources">
+    <h2 class="section-title">KAABAYAAL AQOON</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Free Courses</h3>
+            <p>Access online educational courses and tutorials.</p>
+        </div>
+        <div class="card">
+            <h3>Downloadable PDFs</h3>
+            <p>Study guides and notes for offline learning.</p>
+        </div>
+        <div class="card">
+            <h3>Practice Questions</h3>
+            <p>Test your knowledge with quizzes and exercises.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MACLUUMAAD | Educational Content for Everyone</p>
+</footer>
+
+</body>
+</html>
